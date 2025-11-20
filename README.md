@@ -1,2 +1,3 @@
-#README
-Edited from the main branch
+README
+Edited from both
+
